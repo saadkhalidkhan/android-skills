@@ -6,7 +6,7 @@ description: Analyze and create a testing strategy for native Android apps - ins
 license: Complete terms in LICENSE.txt
 metadata:
   author: Google LLC
-  last-updated: '2026-05-15'
+  last-updated: '2026-05-23'
   keywords:
   - android
   - testing
@@ -171,13 +171,13 @@ If you need to take screenshots of the app running in a device, use
 interaction with the system UI (examples: edge-to-edge rendering, notifications,
 picture-in-picture)
 
-### Step 13: Instrumented Screenshot tests
+## Step 13: Instrumented screenshot tests
 
 Install the `com.dropbox.dropshots` plugin in the module and a `Dropshots()`
 JUnit Rule. Create a new instrumented screenshot test for one of the app's
 features.
 
-### Step 14: Install jacoco
+## Step 14: Install jacoco
 
 Install jacoco for local testing code coverage.
 
