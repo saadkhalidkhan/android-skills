@@ -6,7 +6,7 @@ description: Use this skill when upgrading or migrating an Android project from 
 license: Complete terms in LICENSE.txt
 metadata:
   author: Google LLC
-  last-updated: '2026-05-20'
+  last-updated: '2026-05-23'
   keywords:
   - android
   - play billing
@@ -82,7 +82,7 @@ string replacement.
 2. Open [references/version-checklist.md](references/version-checklist.md) and locate the **Smart Version-Specific Checklist**.
 3. **Action**: For every version between your \[Detected Effective Version\] and \[Detected New Version\], verify that every item has been addressed in the code using "Find in Files" or structural analysis.
 4. **Tests** : Run all unit and implementation tests (`./gradlew test`).
-5. **Clean Build** : Verify the project completes a full clean build: `./gradlew clean assembleDebug`. Then, run `./gradlew sync` and `./gradlew build` so that the user can immediately test the new version manually.
+5. **Assemble** : Follow [Gradle verification](../../GRADLE_VERIFICATION.md). Verify with `./gradlew assembleDebug` (do not run `clean` unless release notes require it). Run targeted tests so the user can manually test the new billing version.
 
 ## Final Report
 

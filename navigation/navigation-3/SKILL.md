@@ -8,7 +8,7 @@ description: Learn how to install and migrate to Jetpack Navigation 3, and how t
 license: Complete terms in LICENSE.txt
 metadata:
   author: Google LLC
-  last-updated: '2026-05-15'
+  last-updated: '2026-05-23'
   keywords:
   - recipe
   - Android
@@ -32,6 +32,19 @@ metadata:
   - ViewModel
   - View interop.
 ---
+
+## When to use this skill
+
+| Goal | Start here |
+| ---- | ---------- |
+| Nav 2 → Nav 3 migration | [Migration guide](references/android/guide/navigation/navigation-3/migration-guide.md) |
+| Still on string routes in Nav 2 | [Type-safe destinations](references/android/guide/navigation/type-safe-destinations.md) then migration guide |
+| Bottom nav + multiple back stacks | [Common UI recipe](references/android/guide/navigation/navigation-3/recipes/common-ui.md) |
+| Dialogs, bottom sheets, list-detail, two-pane | **Scenes** recipes below |
+| Adaptive list-detail with Material 3 | [Material list-detail](references/android/guide/navigation/navigation-3/recipes/material-listdetail.md) — also see `adaptive` skill |
+| Deep links | [Basic](references/android/guide/navigation/navigation-3/recipes/deeplinks-basic.md) → [Advanced](references/android/guide/navigation/navigation-3/recipes/deeplinks-advanced.md) |
+| Auth / onboarding flows | [Conditional navigation](references/android/guide/navigation/navigation-3/recipes/conditional.md) |
+| Hilt or Koin modularization | [Modular Hilt](references/android/guide/navigation/navigation-3/recipes/modular-hilt.md) / [Modular Koin](references/android/guide/navigation/navigation-3/recipes/modular-koin.md) |
 
 ## Migration guide
 

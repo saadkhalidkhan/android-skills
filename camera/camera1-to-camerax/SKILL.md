@@ -6,7 +6,7 @@ description: Use this skill to migrate legacy Android camera implementations (Ca
 license: Complete terms in LICENSE.txt
 metadata:
   author: Google LLC
-  last-updated: '2026-05-06'
+  last-updated: '2026-05-23'
   keywords:
   - Android
   - CameraX
@@ -20,15 +20,23 @@ metadata:
 
 ## Step 0: Add Dependencies
 
-Check for and add the required CameraX dependencies. Use version 1.3.0 or higher
-for interoperability, or version 1.5.0 or higher for Compose extensions.
+Resolve `{CAMERAX_VERSION}` before editing Gradle files:
+
+1. If the project already pins CameraX, keep that version if it meets the minimum below.
+2. Otherwise fetch [camera-core Maven metadata](https://dl.google.com/dl/android/maven2/androidx/camera/camera-core/maven-metadata.xml) and use the latest **stable** release (ignore `-alpha`, `-beta`, `-rc`).
+3. If metadata is unavailable, use **1.5.0** as the default (supports Compose `CameraXViewfinder`).
+
+Minimums:
+
+- **1.3.0+** for View-based `PreviewView` interoperability.
+- **1.5.0+** when using `androidx.camera.compose.CameraXViewfinder`.
 
 If you are using a Version Catalog (`libs.versions.toml`), add the following:
 
 
 ```kotlin
 [versions]
-camerax = "<minimum_version_needed>"
+camerax = "{CAMERAX_VERSION}"
 
 [libraries]
 androidx-camera-core = { group = "androidx.camera", name = "camera-core", version.ref = "camerax" }
@@ -57,11 +65,11 @@ Without a Version Catalog, fall back to these standard Gradle dependencies:
 
 
 ```kotlin
-implementation "androidx.camera:camera-core:<minimum_version_needed>"
-implementation "androidx.camera:camera-camera2:<minimum_version_needed>"
-implementation "androidx.camera:camera-lifecycle:<minimum_version_needed>"
-implementation "androidx.camera:camera-view:<minimum_version_needed>"
-implementation "androidx.camera:camera-compose:<minimum_version_needed>"
+implementation "androidx.camera:camera-core:{CAMERAX_VERSION}"
+implementation "androidx.camera:camera-camera2:{CAMERAX_VERSION}"
+implementation "androidx.camera:camera-lifecycle:{CAMERAX_VERSION}"
+implementation "androidx.camera:camera-view:{CAMERAX_VERSION}"
+implementation "androidx.camera:camera-compose:{CAMERAX_VERSION}"
 ```
 
 <br />
