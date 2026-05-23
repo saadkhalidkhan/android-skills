@@ -183,6 +183,10 @@ Install jacoco for local testing code coverage.
 
 - Add the `jacoco` plugin to each module that contains tests.
 
+## Verification
+
+After changing dependencies or test infrastructure, follow [Gradle verification](../../GRADLE_VERIFICATION.md).
+
 ## Final touches
 
 - Ask whether to document the findings of the analysis and the changes applied

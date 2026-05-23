@@ -55,7 +55,9 @@ AI can make mistakes, so always double-check the results.
 
 Submit a GitHub issue to provide feedback, report issues, or make new skill requests and changes.
 
-Public contributions are not accepted at this time.
+Public pull requests are not accepted at this time. See [CONTRIBUTING.md](CONTRIBUTING.md) for issue templates and how to propose skill fixes.
+
+Browse all skills in [SKILLS.md](SKILLS.md).
 
 ## License
 

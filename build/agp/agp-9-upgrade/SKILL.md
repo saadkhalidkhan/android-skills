@@ -6,7 +6,7 @@ description: Upgrades, or migrates, an Android project to use Android Gradle Plu
 license: Complete terms in LICENSE.txt
 metadata:
   author: Google LLC
-  last-updated: '2026-04-17'
+  last-updated: '2026-05-23'
   keywords:
   - Android Gradle Plugin 9
   - AGP 9
@@ -91,7 +91,8 @@ Additionally, delete all temporary files you've created.
 
 ## Verification
 
-After migration, verify the following:
+After migration, follow [Gradle verification](../../../GRADLE_VERIFICATION.md) at the
+repository root. At minimum:
 
 1. Gradle IDE sync succeeds.
 2. `./gradlew help` succeeds.
