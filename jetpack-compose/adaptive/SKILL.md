@@ -10,7 +10,7 @@ description: Instructions to make or update an app's UI so that it adapts to dif
 license: Complete terms in LICENSE.txt
 metadata:
   author: Google LLC
-  last-updated: '2026-05-20'
+  last-updated: '2026-05-23'
   keywords:
   - android
   - ui
@@ -75,7 +75,7 @@ phone in portrait mode. On larger screen hand-held devices, like tablets and
 unfolded foldables, the navigation area must be accessible from the edge of the
 screen (navigation rail).
 
-If you need to provide more screen real state for the content, hide the
+If you need to provide more screen space for the content, hide the
 navigation area. Examples of this include:
 
 - Hiding the navigation bar when the user scrolls down and showing it again when the user scrolls up. The assumption is that when the user is scrolling down, they are consuming content but when scrolling up they are trying to navigate away from that content.

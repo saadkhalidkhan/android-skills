@@ -8,7 +8,7 @@ description: Expert guidance for working with Wear OS Compose Material3. Use thi
 license: Complete terms in LICENSE.txt
 metadata:
   author: Google LLC
-  last-updated: '2026-05-20'
+  last-updated: '2026-05-23'
   keywords:
   - Wear OS
   - Compose
@@ -33,10 +33,10 @@ metadata:
      1. **Min SDK:** Ensure `minSdk` is at least **25** (Wear OS 2.0).
 4. **Sample Extraction Mandate**: Wear Compose libraries ship with an
    additional JAR file which contains individual samples for each and every
-   component. You MUST NOT propose code changes until the samples in Capability
-
-   files are incomplete and NOT a substitute for these samples; bypassing
-   extraction is an environment setup failure.
+   component. You MUST NOT propose code changes until you complete **Capability
+   2: Component samples** below (extract and read the official samples). Library
+   documentation alone is incomplete and NOT a substitute for these samples;
+   bypassing extraction is an environment setup failure.
 
 ## Gotchas
 
@@ -112,7 +112,7 @@ before proceeding.
 #### Step 4: Read Samples and Implement
 
 1. Read the relevant `.kt` sample files.
-2. Use these official, version-matched samples as the for:
+2. Use these official, version-matched samples as the source of truth for:
    - Required parameters and slot names.
    - Default styling and typography tokens.
    - Interactive behaviors (e.g., `onClick`, `onLongClick`).
